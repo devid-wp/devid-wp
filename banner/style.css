@@ -5,13 +5,14 @@
    ========================================================== */
 
 :root {
-  --bg: #0a0b0d;
+  --bg: #070809;
   --text: #f2f4f7;
   --muted: #8b919c;
-  --faint: #555b66;
+  --faint: #4e545e;
   --line: rgba(255, 255, 255, 0.08);
   --line-soft: rgba(255, 255, 255, 0.05);
   --accent: #7ee787;
+  --accent-glow: rgba(126, 231, 135, 0.14);
   --accent-soft: rgba(126, 231, 135, 0.1);
 
   --sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue",
@@ -57,9 +58,11 @@ body {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(1100px 560px at 88% -12%, rgba(126, 231, 135, 0.07), transparent 62%),
+    radial-gradient(900px 480px at 14% -8%, rgba(126, 231, 135, 0.08), transparent 62%),
+    radial-gradient(1100px 560px at 88% -12%, rgba(126, 231, 135, 0.06), transparent 62%),
     radial-gradient(900px 520px at -8% 112%, rgba(120, 168, 255, 0.05), transparent 60%),
-    radial-gradient(700px 380px at 50% 50%, rgba(255, 255, 255, 0.015), transparent 70%);
+    radial-gradient(600px 300px at 50% 120%, rgba(126, 231, 135, 0.05), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 3px);
   pointer-events: none;
 }
 
@@ -74,6 +77,75 @@ body {
   pointer-events: none;
 }
 
+/* ---- HUD frame corners ---- */
+
+.fx {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 0 solid var(--accent);
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.fx.tl {
+  top: 20px;
+  left: 20px;
+  border-top-width: 1.5px;
+  border-left-width: 1.5px;
+  border-top-left-radius: 12px;
+  box-shadow: -1px 1px 8px rgba(126, 231, 135, 0.15);
+}
+
+.fx.tr {
+  top: 20px;
+  right: 20px;
+  border-top-width: 1.5px;
+  border-right-width: 1.5px;
+  border-top-right-radius: 12px;
+  box-shadow: 1px 1px 8px rgba(126, 231, 135, 0.15);
+}
+
+.fx.bl {
+  bottom: 20px;
+  left: 20px;
+  border-bottom-width: 1.5px;
+  border-left-width: 1.5px;
+  border-bottom-left-radius: 12px;
+  box-shadow: -1px -1px 8px rgba(126, 231, 135, 0.15);
+}
+
+.fx.br {
+  bottom: 20px;
+  right: 20px;
+  border-bottom-width: 1.5px;
+  border-right-width: 1.5px;
+  border-bottom-right-radius: 12px;
+  box-shadow: 1px -1px 8px rgba(126, 231, 135, 0.15);
+}
+
+/* ---- perspective floor grid ---- */
+
+.floor {
+  position: absolute;
+  left: -12%;
+  right: -12%;
+  bottom: 0;
+  height: 320px;
+  background-image:
+    linear-gradient(rgba(126, 231, 135, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126, 231, 135, 0.1) 1px, transparent 1px);
+  background-size: 44px 44px;
+  transform: perspective(380px) rotateX(68deg);
+  transform-origin: 50% 100%;
+  -webkit-mask-image: linear-gradient(to top, #000, transparent 72%);
+  mask-image: linear-gradient(to top, #000, transparent 72%);
+  opacity: 0.5;
+  z-index: 0;
+  pointer-events: none;
+}
+
 .banner > * {
   position: relative;
   z-index: 1;
@@ -85,8 +157,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 24px;
+  padding-bottom: 22px;
   border-bottom: 1px solid var(--line-soft);
+  box-shadow: 0 1px 0 rgba(126, 231, 135, 0.12);
   font-family: var(--mono);
   font-size: 12px;
   letter-spacing: 0.14em;
@@ -106,6 +179,34 @@ body {
   height: 6px;
   border-radius: 50%;
   background: var(--accent);
+  box-shadow: 0 0 10px 2px var(--accent-glow);
+}
+
+/* ---- telemetry ---- */
+
+.telemetry {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  color: var(--faint);
+  text-transform: uppercase;
+  line-height: 1.55;
+  text-align: right;
+}
+
+.t-row {
+  display: block;
+  white-space: nowrap;
+}
+
+.dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 7px var(--accent);
+  margin-right: 7px;
 }
 
 .meta {
@@ -125,14 +226,15 @@ body {
 /* ---- hero ---- */
 
 .hero {
-  padding: 26px 0 20px;
+  padding: 30px 0 20px;
 }
 
 .name {
-  font-size: 62px;
+  font-size: 64px;
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1;
+  text-shadow: 0 0 46px var(--accent-glow), 0 0 12px rgba(126, 231, 135, 0.08);
 }
 
 .name em {
@@ -141,7 +243,7 @@ body {
 }
 
 .tagline {
-  margin-top: 12px;
+  margin-top: 14px;
   font-size: 17px;
   color: var(--muted);
   letter-spacing: 0.005em;
@@ -152,12 +254,34 @@ body {
   font-weight: 500;
 }
 
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  margin-left: 6px;
+  vertical-align: -2px;
+  background: var(--accent);
+  box-shadow: 0 0 9px var(--accent);
+  opacity: 0.85;
+  animation: blink 1.1s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.06;
+  }
+}
+
 /* ---- directions ---- */
 
 .directions {
   display: flex;
-  gap: 16px;
-  margin-top: 22px;
+  gap: 14px;
+  margin-top: 26px;
   flex-wrap: nowrap;
 }
 
@@ -171,8 +295,9 @@ body {
   gap: 8px;
   padding: 7px 14px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 6px;
   background: rgba(255, 255, 255, 0.02);
+  box-shadow: inset 0 0 12px rgba(126, 231, 135, 0.03);
 }
 
 .dir i {
@@ -180,6 +305,7 @@ body {
   height: 4px;
   border-radius: 50%;
   background: var(--accent);
+  box-shadow: 0 0 6px var(--accent);
   opacity: 0.9;
 }
 
@@ -227,7 +353,7 @@ body {
   gap: 4px;
   padding: 15px 18px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 10px;
   background: rgba(255, 255, 255, 0.018);
   text-decoration: none;
   color: inherit;
