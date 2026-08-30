@@ -77,54 +77,6 @@ body {
   pointer-events: none;
 }
 
-/* ---- HUD frame corners ---- */
-
-.fx {
-  position: absolute;
-  width: 26px;
-  height: 26px;
-  border: 0 solid var(--accent);
-  opacity: 0.45;
-  pointer-events: none;
-  z-index: 3;
-}
-
-.fx.tl {
-  top: 20px;
-  left: 20px;
-  border-top-width: 1.5px;
-  border-left-width: 1.5px;
-  border-top-left-radius: 12px;
-  box-shadow: -1px 1px 8px rgba(126, 231, 135, 0.15);
-}
-
-.fx.tr {
-  top: 20px;
-  right: 20px;
-  border-top-width: 1.5px;
-  border-right-width: 1.5px;
-  border-top-right-radius: 12px;
-  box-shadow: 1px 1px 8px rgba(126, 231, 135, 0.15);
-}
-
-.fx.bl {
-  bottom: 20px;
-  left: 20px;
-  border-bottom-width: 1.5px;
-  border-left-width: 1.5px;
-  border-bottom-left-radius: 12px;
-  box-shadow: -1px -1px 8px rgba(126, 231, 135, 0.15);
-}
-
-.fx.br {
-  bottom: 20px;
-  right: 20px;
-  border-bottom-width: 1.5px;
-  border-right-width: 1.5px;
-  border-bottom-right-radius: 12px;
-  box-shadow: 1px -1px 8px rgba(126, 231, 135, 0.15);
-}
-
 /* ---- perspective floor grid ---- */
 
 .floor {
