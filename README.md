@@ -2,7 +2,36 @@
   <img src="./banner/Pasted image.png" width="100%" alt="KR1M12 Profile Banner">
 </p>
 
----
+<br>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="20%">
+        <img src="https://skillicons.dev/icons?i=python" width="36" alt="Python"><br>
+        <sub><b>Python</b></sub>
+      </td>
+      <td align="center" width="20%">
+        <img src="https://skillicons.dev/icons?i=go" width="36" alt="Go"><br>
+        <sub><b>Go</b></sub>
+      </td>
+      <td align="center" width="20%">
+        <img src="https://skillicons.dev/icons?i=linux" width="36" alt="Linux"><br>
+        <sub><b>Linux</b></sub>
+      </td>
+      <td align="center" width="20%">
+        <img src="https://skillicons.dev/icons?i=tensorflow" width="36" alt="AI"><br>
+        <sub><b>AI</b></sub>
+      </td>
+      <td align="center" width="20%">
+        <img src="https://skillicons.dev/icons?i=vscode" width="36" alt="Dev Tools"><br>
+        <sub><b>Dev Tools</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br>
 
 ## About Me
 
@@ -11,33 +40,6 @@ Hey, I'm **KR1M12** — I build real software.
 Most of my time goes to Python, Go and Linux, with a growing interest in AI and developer tooling. I enjoy building systems, experimenting with technology and turning rough ideas into working software.
 
 > Active development · Summer 2026 — **600+ commits**
-
----
-
-## Tech Stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=python" width="40">
-      <img src="https://skillicons.dev/icons?i=go" width="40">
-      <img src="https://skillicons.dev/icons?i=cpp" width="40">
-    </td>
-    <td align="center" width="33%">
-      <b>Systems & Tools</b><br><br>
-      <img src="https://skillicons.dev/icons?i=linux" width="40">
-      <img src="https://skillicons.dev/icons?i=git" width="40">
-      <img src="https://skillicons.dev/icons?i=docker" width="40">
-    </td>
-    <td align="center" width="33%">
-      <b>Interests</b><br><br>
-      <a href="https://en.wikipedia.org/wiki/Artificial_intelligence"><img src="https://img.shields.io/badge/AI-7cf0a4?style=flat&logo=tensorflow&logoColor=0b1328" height="32"></a>
-      <a href="https://en.wikipedia.org/wiki/Developer_tool"><img src="https://img.shields.io/badge/Dev-Tools-9fd8ff?style=flat&logo=git&logoColor=0b1328" height="32"></a>
-      <a href="https://en.wikipedia.org/wiki/Operating_system"><img src="https://img.shields.io/badge/Systems-7cf0a4?style=flat&logo=linux&logoColor=0b1328" height="32"></a>
-    </td>
-  </tr>
-</table>
 
 ---
 
