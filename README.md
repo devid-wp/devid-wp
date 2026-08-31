@@ -5,50 +5,19 @@
 <br>
 
 <div align="center">
-
-### Languages
-
-<table>
-  <tr>
-    <td align="center" width="100"><b>Python</b><br><img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"></td>
-    <td align="center" width="100"><b>Go</b><br><img src="https://skillicons.dev/icons?i=go" width="42" alt="Go"></td>
-    <td align="center" width="100"><b>C++</b><br><img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++"></td>
-    <td align="center" width="100"><b>JavaScript</b><br><img src="https://skillicons.dev/icons?i=javascript" width="42" alt="JavaScript"></td>
-  </tr>
-</table>
-
-### Systems & Development
-
-<table>
-  <tr>
-    <td align="center" width="100"><b>Linux</b><br><img src="https://skillicons.dev/icons?i=linux" width="42" alt="Linux"></td>
-    <td align="center" width="100"><b>Git</b><br><img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"></td>
-    <td align="center" width="100"><b>Docker</b><br><img src="https://skillicons.dev/icons?i=docker" width="42" alt="Docker"></td>
-    <td align="center" width="100"><b>GitHub</b><br><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"></td>
-  </tr>
-</table>
-
-### Tools & Technologies
-
-<table>
-  <tr>
-    <td align="center" width="100"><b>VS Code</b><br><img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"></td>
-    <td align="center" width="100"><b>SQLite</b><br><img src="https://skillicons.dev/icons?i=sqlite" width="42" alt="SQLite"></td>
-    <td align="center" width="100"><b>PostgreSQL</b><br><img src="https://skillicons.dev/icons?i=postgres" width="42" alt="PostgreSQL"></td>
-    <td align="center" width="100"><b>FastAPI</b><br><img src="https://skillicons.dev/icons?i=fastapi" width="42" alt="FastAPI"></td>
-  </tr>
-</table>
-
-### Interests / Areas
-
-<table>
-  <tr>
-    <td align="center" width="100"><b>AI</b><br><img src="https://skillicons.dev/icons?i=tensorflow" width="42" alt="AI"></td>
-    <td align="center" width="100"><b>Developer Tools</b><br><img src="https://skillicons.dev/icons?i=vscode" width="42" alt="Developer Tools"></td>
-    <td align="center" width="100"><b>Systems</b><br><img src="https://skillicons.dev/icons?i=linux" width="42" alt="Systems"></td>
-  </tr>
-</table>
-
+  <table>
+    <tr>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="40" alt="Python"><br><sub><b>Python</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=go" width="40" alt="Go"><br><sub><b>Go</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp" width="40" alt="C++"><br><sub><b>C++</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=javascript" width="40" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux"><br><sub><b>Linux</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="40" alt="Git"><br><sub><b>Git</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker"><br><sub><b>Docker</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
+      <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tensorflow" width="40" alt="AI / Machine Learning"><br><sub><b>AI / ML</b></sub></td>
+    </tr>
+  </table>
 </div>
 
 <br>
